@@ -1,0 +1,235 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Aisha Shah – Web &amp; UI Design · Python Automation</title>
+  <meta name="description" content="Portfolio of Aisha Shah: Computer Science graduate building clean web interfaces, Flutter apps and AI-powered automation. German native, English fluent.">
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Fraunces:opsz,wght@9..144,500;9..144,600&family=Inter:wght@400;500;600&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="styles.css">
+</head>
+<body>
+
+<header class="nav">
+  <div class="wrap nav-inner">
+    <a href="#top" class="brand">Aisha Shah</a>
+    <nav class="nav-links" aria-label="Main">
+      <a href="#projects">Projects</a>
+      <a href="#experience">Experience</a>
+      <a href="#skills">Skills</a>
+      <a href="#contact" class="btn btn-small">Get in touch</a>
+    </nav>
+  </div>
+</header>
+
+<main id="top">
+
+  <!-- Hero -->
+  <section class="hero wrap">
+    <p class="eyebrow">Web &amp; UI design · Python automation · Deutsch / English</p>
+    <h1>I design clean interfaces and build the automation behind them.</h1>
+    <p class="lead">
+      Computer Science graduate (UCLan, 2025) and native German speaker. I've designed and built real products
+      for a German B2B business: a quote-request website and an AI chatbot that turns customer
+      messages into bookings.
+    </p>
+    <div class="hero-actions">
+      <a href="#projects" class="btn">See my projects</a>
+      <a href="https://github.com/aisha20118" class="btn btn-ghost" target="_blank" rel="noopener">GitHub</a>
+    </div>
+    <ul class="facts">
+      <li><span>Degree</span>BSc (Hons) Computer Science, University of Central Lancashire</li>
+      <li><span>Languages</span>German (native) · English (fluent) · Urdu (fluent)</li>
+      <li><span>Location</span>Lancashire. Open to Manchester, Leeds, hybrid and remote</li>
+    </ul>
+  </section>
+
+  <!-- Projects -->
+  <section id="projects" class="projects">
+    <div class="wrap">
+      <h2 class="section-title">Selected projects</h2>
+    </div>
+
+    <!-- Project 1 -->
+    <article class="project wrap">
+      <div class="project-head">
+        <span class="num">01</span>
+        <div>
+          <h3>B2B Tyre Collection Website</h3>
+          <p class="meta">Design &amp; build · German-language · 2025</p>
+        </div>
+      </div>
+      <div class="project-body">
+        <div class="project-text">
+          <p><strong>The problem.</strong> A German used-tyre collection company had an outdated WordPress site.
+            Garages and dealerships had no quick way to request a quote online.</p>
+          <p><strong>What I built.</strong> I designed the site in Figma and built it with Astro and Tailwind CSS.
+            Customers pick how many tyres they have, the tyre type and condition, and see their request summarised
+            live before sending it. I also built a separate landing page for paid ads.</p>
+          <ul class="points">
+            <li>Interactive multi-step quote flow with custom picker components</li>
+            <li>Mobile-first, with a sticky call/WhatsApp bar</li>
+            <li>GDPR cookie consent: the map and tracking only load after the visitor agrees</li>
+            <li>Static build: fast, no CMS, with an auto-generated sitemap</li>
+          </ul>
+          <p class="tags"><span>Figma</span><span>Astro</span><span>Tailwind CSS</span><span>TypeScript</span><span>PHP</span></p>
+          <a class="link" href="https://github.com/aisha20118/b2b-tyre-website" target="_blank" rel="noopener">View code on GitHub →</a>
+        </div>
+        <div class="project-media">
+          <figure class="shot shot-browser"><img src="images/web-home.jpg" alt="Homepage of the tyre collection website with a 'How many tyres?' picker" loading="lazy" width="1440" height="900"></figure>
+          <div class="media-row">
+            <figure class="shot shot-browser"><img src="images/web-quote.jpg" alt="Quote page with 500 tyres and PKW tyres selected and a live request summary" loading="lazy" width="1440" height="1000"></figure>
+            <figure class="shot shot-plain"><img src="images/web-mobile.jpg" alt="Homepage on a mobile phone" loading="lazy" width="700" height="940"></figure>
+          </div>
+        </div>
+      </div>
+    </article>
+
+    <!-- Project 2 -->
+    <article class="project wrap">
+      <div class="project-head">
+        <span class="num">02</span>
+        <div>
+          <h3>Bilingual Lead &amp; Booking Bot</h3>
+          <p class="meta">Python · Claude API · WhatsApp / Telegram · 2025 – present</p>
+        </div>
+      </div>
+      <div class="project-body">
+        <div class="project-text">
+          <p><strong>The problem.</strong> The same business received customer enquiries on WhatsApp in everyday German.
+            Someone had to read every message, ask for missing details, work out the distance and book a collection slot by hand.</p>
+          <p><strong>What I built.</strong> A Python chatbot that reads each message, uses the Claude API to pull out
+            the lead details, asks follow-up questions when information is missing, and books a collection.</p>
+          <ul class="points">
+            <li>Turns free-text German into structured data: name, address, tyre count, type, email</li>
+            <li>Geocodes the address and checks the driving distance from the depot</li>
+            <li>Offers available slots based on working days and vehicle capacity, and stores bookings in SQLite</li>
+            <li>Generates daily and weekly route schedules for the driver as PDFs</li>
+          </ul>
+          <p class="tags"><span>Python</span><span>FastAPI</span><span>Claude API</span><span>WhatsApp Cloud API</span><span>Telegram API</span><span>SQLite</span></p>
+          <a class="link" href="https://github.com/aisha20118/tyre-collection-bot" target="_blank" rel="noopener">View code on GitHub →</a>
+        </div>
+        <div class="project-media">
+          <div class="bot-demo" aria-label="Illustration of the bot turning a German conversation into structured lead data">
+            <div class="chat">
+              <p class="chat-label">Customer messages</p>
+              <p class="bubble in">Hallo, wir sind eine Kfz-Werkstatt in Koblenz und haben regelmäßig alte Reifen. Könnt ihr die abholen?</p>
+              <p class="bubble in">So 200 bis 250 Stück PKW-Reifen, nicht auf Felgen.</p>
+              <p class="bubble in">Thomas Bauer, Musterstraße 12, 56068 Koblenz</p>
+            </div>
+            <div class="arrow" aria-hidden="true">→</div>
+            <div class="lead-card">
+              <p class="chat-label">Extracted lead</p>
+              <dl>
+                <dt>Kundenname</dt><dd>Thomas Bauer</dd>
+                <dt>Kundentyp</dt><dd>Werkstatt</dd>
+                <dt>Adresse</dt><dd>Musterstraße 12, 56068 Koblenz</dd>
+                <dt>Menge</dt><dd>200–250</dd>
+                <dt>Reifenart</dt><dd>PKW, ohne Felgen</dd>
+                <dt>Next step</dt><dd class="ok">Offer collection slots</dd>
+              </dl>
+            </div>
+            <p class="caption">Illustration based on the bot's test scenarios. The customer is fictional.</p>
+          </div>
+        </div>
+      </div>
+    </article>
+
+    <!-- Project 3 -->
+    <article class="project wrap">
+      <div class="project-head">
+        <span class="num">03</span>
+        <div>
+          <h3>Hotel Self Check-in Kiosk</h3>
+          <p class="meta">Final-year project · Flutter · 2025</p>
+        </div>
+      </div>
+      <div class="project-body">
+        <div class="project-text">
+          <p><strong>The problem.</strong> Hotel check-in often means long queues and language barriers,
+            and reception staff spend much of their time on routine tasks.</p>
+          <p><strong>What I built.</strong> A cross-platform Flutter app for a lobby kiosk. Guests check in, pay by card,
+            receive a QR room key, order extra services and check out, in English or German.</p>
+          <ul class="points">
+            <li>Card payments through the Stripe API (test mode)</li>
+            <li>Bookings, payments and room keys stored in Firebase Cloud Firestore</li>
+            <li>Kiosk-safe: an inactivity timer warns the guest, then returns to the start screen</li>
+            <li>Planned with a Waterfall approach, then built in Agile-style iterations</li>
+          </ul>
+          <p class="tags"><span>Flutter</span><span>Dart</span><span>Firebase</span><span>Stripe API</span><span>UI design</span></p>
+          <a class="link" href="https://github.com/aisha20118/hotel-kiosk-app" target="_blank" rel="noopener">View code on GitHub →</a>
+          <a class="link link-quiet" href="images/kiosk-poster.jpg" target="_blank" rel="noopener">View project poster →</a>
+        </div>
+        <div class="project-media">
+          <div class="phones">
+            <figure class="phone"><img src="images/kiosk-welcome.jpg" alt="Kiosk welcome screen with Check-in and Check-out buttons" loading="lazy" width="540" height="1200"></figure>
+            <figure class="phone"><img src="images/kiosk-room-key.jpg" alt="Digital room key screen with a QR code" loading="lazy" width="540" height="1200"></figure>
+            <figure class="phone"><img src="images/kiosk-check-out.jpg" alt="Check-out details screen with stay summary" loading="lazy" width="540" height="1200"></figure>
+          </div>
+        </div>
+      </div>
+    </article>
+  </section>
+
+  <!-- Experience -->
+  <section id="experience" class="wrap section">
+    <h2 class="section-title">Experience</h2>
+    <ol class="timeline">
+      <li>
+        <p class="when">Jan 2026 – present</p>
+        <div>
+          <h3>Sales Executive · Freighthero Limited</h3>
+          <p>I handle German and English B2B enquiries, quotes and international export coordination. I also run Meta lead-generation campaigns and keep the CRM pipeline up to date.</p>
+        </div>
+      </li>
+      <li>
+        <p class="when">May 2023 – May 2024</p>
+        <div>
+          <h3>IT Technical Support Analyst · Fujitsu (via Foundever)</h3>
+          <p>I supported business users in English and German with hardware, Windows, Microsoft 365 and access issues. I managed tickets in Salesforce to SLA targets and escalated complex faults with full diagnostic details.</p>
+        </div>
+      </li>
+      <li>
+        <p class="when">2020 – 2025</p>
+        <div>
+          <h3>BSc (Hons) Computer Science · University of Central Lancashire</h3>
+          <p>Modules included Artificial Intelligence, Database Systems, Cybersecurity, Advanced Programming and Agile.</p>
+        </div>
+      </li>
+    </ol>
+  </section>
+
+  <!-- Skills -->
+  <section id="skills" class="wrap section">
+    <h2 class="section-title">Skills</h2>
+    <div class="skills">
+      <div><h3>Design &amp; front-end</h3><p>Figma, UI prototyping, HTML, CSS, JavaScript, Astro, Tailwind CSS, Flutter, Canva</p></div>
+      <div><h3>Code &amp; data</h3><p>Python, SQL, REST APIs, LLM APIs (Claude), FastAPI, Firebase, data extraction, web scraping</p></div>
+      <div><h3>Tools &amp; systems</h3><p>Git &amp; GitHub, Salesforce CRM, Microsoft 365, Meta Business Suite, Stripe</p></div>
+      <div><h3>Languages</h3><p>German (native), English (fluent), Urdu (fluent)</p></div>
+    </div>
+  </section>
+
+  <!-- Contact -->
+  <section id="contact" class="contact">
+    <div class="wrap">
+      <h2>Let's work together</h2>
+      <p>I'm looking for a junior role in web and UI design, data or AI automation, especially where German is useful.</p>
+      <div class="hero-actions">
+        <a href="mailto:aisha20118@hotmail.com" class="btn btn-light">aisha20118@hotmail.com</a>
+        <a href="https://github.com/aisha20118" class="btn btn-ghost-light" target="_blank" rel="noopener">GitHub</a>
+      </div>
+    </div>
+  </section>
+
+</main>
+
+<footer class="footer wrap">
+  <p>© 2026 Aisha Shah</p>
+  <p>Designed and built by me with HTML and CSS</p>
+</footer>
+
+</body>
+</html>
